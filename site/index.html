@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SKYNET//MONITOR :: SWITCHBOARD</title>
+  <meta name="description" content="Dos instrumentos, una señal. Elegí entre el visor táctico y el expediente terminal de SKYNET//MONITOR.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="SKYNET//MONITOR :: SWITCHBOARD">
+  <meta property="og:description" content="Dos instrumentos, una señal. Elegí entre el visor táctico y el expediente terminal.">
+  <meta property="og:url" content="https://superdandi.github.io/skynet-hub/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='23' font-size='22' text-anchor='middle' fill='%2300ff41' font-family='monospace'%3E%E2%8D%81%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <main class="shell">
+    <header class="topbar">
+      <div class="title">SKYNET//MONITOR <span>:: SWITCHBOARD</span></div>
+      <div class="topbar-right">[ SELECT TERMINAL ] <span id="clock">--:--:-- UTC</span></div>
+    </header>
+
+    <div class="system-strip" id="system-strip">
+      <span id="feed-a-state">FEED A: LINKING...</span>
+      <span id="feed-b-state">FEED B: LINKING...</span>
+      <span class="strip-right">TWO INSTRUMENTS / ONE SIGNAL</span>
+    </div>
+
+    <section class="records" aria-label="Terminales disponibles">
+      <article class="record">
+        <div class="record-head">
+          <span class="record-id">[01]</span>
+          <span class="record-name">LIVE FEED</span>
+          <span class="record-alt">VISOR TÁCTICO</span>
+        </div>
+        <div class="record-body">
+          <p>Nivel global, feed de incidentes, mapa y sirenas. Para ver el estado en un vistazo.</p>
+          <p class="en">Global threat level, incident feed, world map and sirens. The state of things at a glance.</p>
+          <div class="telemetry" id="visor-status">&gt; LEYENDO SEÑAL...</div>
+        </div>
+        <a class="entry" href="https://superdandi.github.io/skynet-monitor-spa/">ENTRAR AL TABLERO <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="record">
+        <div class="record-head">
+          <span class="record-id">[02]</span>
+          <span class="record-name">CLASSIFIED DOSSIER</span>
+          <span class="record-alt">TERMINAL LITERARIO</span>
+        </div>
+        <div class="record-body">
+          <p>Expedientes, notas de campo, redacciones y proyecciones en EN/ES/FR. Para leer despacio.</p>
+          <p class="en">Dossiers, field notes, redactions and projections in EN/ES/FR. For slower reading.</p>
+          <div class="telemetry" id="dossier-status">&gt; LEYENDO SEÑAL...</div>
+        </div>
+        <a class="entry" href="https://superdandi.github.io/skynet-monitor/">ABRIR EL EXPEDIENTE <span aria-hidden="true">→</span></a>
+      </article>
+    </section>
+
+    <p class="hint">¿Ver el incidente? → <strong>VISOR</strong>. ¿Leer el informe? → <strong>EXPEDIENTE</strong>.</p>
+
+    <footer>
+      <span>REPOS:</span>
+      <a href="https://github.com/superdandi/skynet-monitor-spa">SPA</a>
+      <a href="https://github.com/superdandi/skynet-monitor">NEXT</a>
+      <a href="https://github.com/superdandi/skynet-hub">HUB</a>
+      <span class="footer-right">NO ES UN SISTEMA DE DEFENSA. ES UN TERMINAL.</span>
+    </footer>
+
+    <noscript>
+      <p class="noscript">Los datos en vivo requieren JavaScript. Los accesos directos siguen funcionando. / Live status requires JavaScript; both entry links still work.</p>
+    </noscript>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
