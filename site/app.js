@@ -31,7 +31,9 @@ function shortDate(value) {
   if (!value) return 'FECHA DESCONOCIDA'
   const date = new Date(`${value}T00:00:00Z`)
   if (Number.isNaN(date.getTime())) return String(value).toUpperCase()
-  return date.toLocaleDateString('es-CL', { day: '2-digit', month: 'short', timeZone: 'UTC' }).toUpperCase()
+  return date.toLocaleDateString('es-CL', { day: '2-digit', month: 'short', timeZone: 'UTC' })
+    .replace('-', ' ')
+    .toUpperCase()
 }
 
 function renderVisor(data) {
